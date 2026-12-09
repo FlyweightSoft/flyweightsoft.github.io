@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santhosh M · FlyweightSoft: personal open-source projects</title>
+<meta name="description" content="I'm Santhosh M, a software engineer in Chennai, India. FlyweightSoft is the name I publish my personal open-source projects under, including Thumbi, a free app for databases, SSH, Kubernetes and S3.">
+<link rel="canonical" href="https://flyweightsoft.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1016" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="FlyweightSoft">
+<meta property="og:title" content="Santhosh M · FlyweightSoft">
+<meta property="og:description" content="Software Engineer. Personal open-source projects, built in my spare time. Maker of Thumbi.">
+<meta property="og:url" content="https://flyweightsoft.com/">
+<meta property="og:image" content="https://flyweightsoft.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Person","@id":"https://flyweightsoft.com/#me","name":"Santhosh M","url":"https://flyweightsoft.com/","image":"https://github.com/flyweightsoft.png","jobTitle":"Software Engineer","homeLocation":{"@type":"Place","name":"Chennai, India"},"knowsAbout":["TypeScript","Angular","NestJS","Flutter","Android","iOS","Swift","Xcode","Kubernetes","Docker","Oracle Cloud","Rust","Open source"],"sameAs":["https://github.com/flyweightsoft"]},
+ {"@type":"Brand","@id":"https://flyweightsoft.com/#org","name":"FlyweightSoft","description":"The name Santhosh M publishes personal open-source projects under.","url":"https://flyweightsoft.com/","logo":"https://flyweightsoft.com/android-chrome-512x512.png"},
+ {"@type":"SoftwareApplication","name":"Thumbi","url":"https://thumbi.flyweightsoft.com/","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Windows, Linux","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@id":"https://flyweightsoft.com/#org"}}
+]}
+</script>
+<style>
+:root{
+  --bg:#f6f4ef; --ink:#14212a; --text:#44535c; --muted:#7a878e; --card:#ffffffcc; --line:#e4e1d8;
+  --teal:#0b5ce5; --violet:#de5450; --pink:#c8323a; --amber:#d98a1c;
+  --shadow:0 30px 70px -30px rgba(20,33,42,.35);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0b1016;--ink:#eef4f6;--text:#b3c1c8;--muted:#7d8b92;--card:#121b21cc;--line:#22303a;--teal:#4d8dff;--violet:#f06e69;--pink:#ff7d7a;--amber:#f5b14c;--shadow:0 30px 80px -30px rgba(0,0,0,.8)}
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* soft moving colour behind everything */
+.blob{position:fixed;border-radius:50%;filter:blur(70px);opacity:.3;z-index:-1;pointer-events:none;animation:drift 22s ease-in-out infinite alternate}
+.b1{width:520px;height:520px;background:#0a6cff;top:-180px;left:-140px}
+.b2{width:480px;height:480px;background:#de5450;bottom:-200px;right:-120px;animation-delay:-8s}
+.b3{width:300px;height:300px;background:#0b5ce5;top:40%;left:45%;opacity:.1;animation-delay:-14s}
+@media (prefers-color-scheme: dark){.blob{opacity:.22}.b3{opacity:.1}}
+
+.page{min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;max-width:1180px;margin:0 auto;padding:clamp(12px,2.2vh,22px) 28px clamp(10px,1.6vh,16px);gap:clamp(10px,1.8vh,18px)}
+
+/* top bar */
+header{display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:780;color:var(--ink);letter-spacing:-.015em;font-size:1.3rem}
+.brand img{width:auto;height:50px;display:block}
+header nav{margin-left:auto;display:flex;gap:18px;align-items:center;font-size:.93rem}
+header nav a{color:var(--text);transition:color .2s}
+header nav a:hover{color:var(--ink)}
+header nav .heart{color:var(--pink);font-weight:650}
+
+/* main */
+main{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.me{display:grid;gap:clamp(10px,1.7vh,18px);align-content:center}
+.hello{display:flex;align-items:center;gap:14px}
+.hello p{margin:0;font-size:1rem}
+.hello b{display:block;color:var(--ink);font-size:1.1rem}
+h1{margin:0;color:var(--ink);font-size:clamp(1.9rem,min(4vw,6.4vh),3.4rem);line-height:1.05;letter-spacing:-.035em;font-weight:800;max-width:17ch}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--teal),#0a6cff 45%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:0;font-size:clamp(.95rem,1.9vh,1.08rem);max-width:54ch}
+.status{display:flex;gap:12px;align-items:flex-start;padding:clamp(10px,1.6vh,14px) 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(10px);max-width:520px}
+.dot{flex:none;width:10px;height:10px;margin-top:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 rgba(11,92,229,.5);animation:pulse 2.6s infinite}
+.status p{margin:0;font-size:.95rem}
+.status b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.8rem;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;font-weight:650;font-size:.95rem;border:1px solid var(--line);background:var(--card);color:var(--ink);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn.pink{background:linear-gradient(135deg,#de5450,#c8323a);color:#fff;border-color:transparent}
+.btn.teal{background:linear-gradient(135deg,#0a6cff,#0b5ce5);color:#fff;border-color:transparent}
+
+/* featured open source */
+.feature{position:relative;border-radius:22px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);backdrop-filter:blur(14px);padding:clamp(12px,2vh,18px);display:grid;gap:clamp(8px,1.5vh,14px);transition:transform .5s var(--ease)}
+.feature:hover{transform:translateY(-4px)}
+.label{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:700}
+.label span:last-child{color:var(--muted);letter-spacing:.04em;text-transform:none;font-weight:500}
+.shot{border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;max-height:27vh;background:#0c1419}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform 6s var(--ease)}
+.feature:hover .shot img{transform:scale(1.04)}
+.title{display:flex;gap:12px;align-items:center}
+.title img{width:42px;height:42px;border-radius:11px}
+.title h2{margin:0;color:var(--ink);font-size:1.3rem;letter-spacing:-.02em}
+.title p{margin:0;font-size:.9rem;color:var(--muted)}
+.feature .desc{margin:0;font-size:clamp(.88rem,1.8vh,.95rem)}
+.why{margin:0;font-size:.86rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px}
+.why b{color:var(--pink)}
+
+/* studio strip + footer */
+.studio{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:14px;align-items:stretch}
+.studio .about{padding:4px 18px 4px 0;max-width:290px}
+.studio .about b{color:var(--ink);display:block;font-size:1rem;margin-bottom:2px}
+.studio .about p{margin:0;font-size:.88rem}
+.pillar{padding:clamp(9px,1.5vh,14px) 16px;border-radius:16px;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(10px);transition:border-color .3s,transform .3s var(--ease)}
+.pillar:hover{border-color:var(--teal);transform:translateY(-2px)}
+.pillar b{display:block;color:var(--ink);font-size:.95rem;margin-bottom:2px}
+.pillar p{margin:0;font-size:.84rem}
+.fine{display:block;margin-top:6px;font-size:.78rem;color:var(--muted)}
+.fine a{text-decoration:underline;text-underline-offset:3px}
+
+/* entrance */
+.in{animation:rise .9s var(--ease) backwards;animation-delay:calc(var(--d,0)*90ms + 80ms)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}100%{transform:translate(60px,40px) scale(1.12)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(11,92,229,.45)}70%{box-shadow:0 0 0 10px rgba(11,92,229,0)}100%{box-shadow:0 0 0 0 rgba(11,92,229,0)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+
+/* one screen on desktop; a short scroll only on small screens */
+@media (max-width:979px){
+  main{grid-template-columns:1fr;gap:26px}
+  .studio{grid-template-columns:repeat(3,1fr)}
+  .studio .about{grid-column:1/-1;max-width:none;padding:0}
+  header nav .hide-sm{display:none}
+}
+@media (max-width:640px){.studio{grid-template-columns:1fr}}
+@media (max-width:520px){.page{padding:18px}
+  .brand{font-size:1.12rem;gap:10px}.brand img{height:34px}
+  header nav{gap:14px;font-size:.9rem;white-space:nowrap}
+  .links .btn{flex:1 1 auto;justify-content:center;white-space:nowrap;padding:10px 14px}}
+@media (max-width:360px){.brand{font-size:1rem;gap:8px}.brand img{height:29px}header nav{gap:11px;font-size:.86rem}}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="page">
+  <header class="in" style="--d:0">
+    <a class="brand" href="/" aria-label="FlyweightSoft home"><picture><source srcset="/img/wordmark-dark.svg" media="(prefers-color-scheme: dark)"><img src="/img/wordmark.svg" alt="FlyweightSoft" width="236" height="50"></picture></a>
+    <nav aria-label="Links">
+      <a class="hide-sm" href="https://thumbi.flyweightsoft.com" target="_blank" rel="noopener">Thumbi</a>
+      <a href="https://github.com/flyweightsoft" target="_blank" rel="noopener">GitHub</a>
+      <a class="heart" href="https://github.com/sponsors/flyweightsoft" target="_blank" rel="noopener">💖 Sponsor</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="me" aria-label="About me">
+      <div class="hello in" style="--d:1">
+                <p><b>Hi, I'm Santhosh 👋</b>Software Engineer · Chennai, India</p>
+      </div>
+      <h1 class="in" style="--d:2">I build <em>open-source</em> tools developers enjoy.</h1>
+      <p class="lead in" style="--d:3">By day I work full-time as a software engineer across web, mobile and cloud. In my spare time I build Thumbi, a free, open-source app written in Rust, which I share under the name FlyweightSoft.</p>
+      <div class="chips in" style="--d:4"><span class="chip">TypeScript</span><span class="chip">Angular</span><span class="chip">NestJS</span><span class="chip">Flutter</span><span class="chip">Android Native</span><span class="chip">iOS · Swift · Xcode</span><span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">Oracle Cloud</span><span class="chip">Rust</span></div>
+      <div class="status in" style="--d:5" role="status">
+        <span class="dot" aria-hidden="true"></span>
+        <p><b>Happily engaged in a full-time role.</b> I'm not available for other work. My open-source projects are a personal, spare-time hobby. Thank you for stopping by!</p>
+      </div>
+      <div class="links in" style="--d:6">
+        <a class="btn" href="https://github.com/flyweightsoft" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+        <a class="btn pink" href="https://github.com/sponsors/flyweightsoft" target="_blank" rel="noopener">💖 Sponsor Thumbi</a>
+      </div>
+    </section>
+
+    <article class="feature in" style="--d:3" aria-label="Featured project: Thumbi">
+      <div class="label"><span>Open source · Featured</span><span>MIT · Free</span></div>
+      <a class="shot" href="https://thumbi.flyweightsoft.com" target="_blank" rel="noopener"><picture>
+        <source srcset="/img/thumbi-dark.webp" media="(prefers-color-scheme: dark)">
+        <img src="/img/thumbi.webp" alt="Thumbi showing a SQL query and results" width="1200" height="800">
+      </picture></a>
+      <div class="title"><img src="/img/thumbi-icon.png" alt="" width="42" height="42"><div><h2>Thumbi</h2><p>Databases · SSH · Kubernetes · S3, in one native app</p></div></div>
+      <p class="desc">A free app for macOS, Windows and Linux that replaces the five tools developers keep open all day. Written in Rust and drawn on the GPU.</p>
+      <div class="links">
+        <a class="btn teal" href="https://thumbi.flyweightsoft.com" target="_blank" rel="noopener">Visit Thumbi</a>
+        <a class="btn" href="https://github.com/flyweightsoft/thumbi" target="_blank" rel="noopener">Source code</a>
+      </div>
+      <p class="why"><b>💖 Why sponsor?</b> No ads, no tracking, no paid tier. Sponsors pay for app signing, test machines and time for new features. Any amount helps.</p>
+    </article>
+  </main>
+
+  <section class="studio" aria-label="FlyweightSoft">
+    <div class="about in" style="--d:7"><b>FlyweightSoft</b><p>The name I share my personal open-source projects under. <span class="fine">© 2026 Santhosh M · <a href="https://github.com/flyweightsoft/flyweightsoft.github.io" target="_blank" rel="noopener">page source</a></span></p></div>
+    <div class="pillar in" style="--d:8"><b>🌱 Open source</b><p>Built in public, MIT licensed, free for everyone.</p></div>
+    <div class="pillar in" style="--d:9"><b>🌙 Spare-time projects</b><p>Made for fun and learning, alongside my day job.</p></div>
+    <div class="pillar in" style="--d:10"><b>🦀 Learning in public</b><p>Exploring Rust and fast, native desktop apps.</p></div>
+  </section>
+
+</div>
+</body>
+</html>

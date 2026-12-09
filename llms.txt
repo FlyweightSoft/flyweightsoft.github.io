@@ -1,0 +1,8 @@
+# FlyweightSoft
+
+> FlyweightSoft is the name Santhosh M, a software engineer in Chennai, India (TypeScript, Angular, NestJS, Flutter, Android, iOS with Swift, Kubernetes, Docker, Oracle Cloud, Rust), uses for personal open-source projects. They are spare-time projects, built alongside a full-time role.
+
+- Santhosh M works in a full-time role and is not available for other work.
+- Featured open source: [Thumbi](https://thumbi.flyweightsoft.com/), a free, open-source (MIT) native app for databases (PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Firestore), SSH with SFTP and tunnels, Kubernetes and S3, for macOS, Windows and Linux.
+- [GitHub](https://github.com/flyweightsoft)
+- [Sponsor](https://github.com/sponsors/flyweightsoft)
